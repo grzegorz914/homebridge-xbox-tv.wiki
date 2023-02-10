@@ -29,13 +29,14 @@ Welcome to the homebridge-xbox-tv wiki!
 * To solve this problem the plugin counts the number of Services and not allow add more as 100.
 * If You have configured more as 100 Services some inputs or buttons will not be available in the HomeKit app.
 * The Services in this accessory are:
-  * Information.
-  * Speaker.
-  * Lightbulb.
-  * Fan.
-  * Television.
-  * Inputs, which may range from 6 to 100 as each input is 1 service.
-  * Buttons, which may range from 6 to 100 as each button is 1 service.
+  * Information, 1 service.
+  * Speaker, 1 service.
+  * Lightbulb, 1 service.
+  * Fan, 1 service.
+  * Television, 1 service.
+  * Sensors, each sensor is 1 service.
+  * Inputs, each input is 1 service.
+  * Buttons, each button is 1 service.
 
 ## [What's New](https://github.com/grzegorz914/homebridge-xbox-tv/blob/master/CHANGELOG.md)
 
